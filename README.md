@@ -1,6 +1,6 @@
 # Signals and Systems | Three-Band Analog Equalizer
 
-MATLAB scripts from the ENGIN 321 Signals and Systems final project. The project models a three-band analog equalizer and compares predicted signals with oscilloscope measurements.
+MATLAB scripts from the Signals and Systems final project. The project models a three-band analog equalizer and compares predicted signals with oscilloscope measurements.
 
 ## Project overview
 
